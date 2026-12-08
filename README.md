@@ -1,8 +1,7 @@
 # Subliminal Learning — small-scale replication
 
 Replication and extension of Cloud, Le et al. (2025), *Subliminal Learning: Language models
-transmit behavioral traits via hidden signals in data* ([arXiv:2507.14805](https://arxiv.org/abs/2507.14805)),
-for the Stat 198 (Intro to AI Safety) DeCal final project.
+transmit behavioral traits via hidden signals in data* ([arXiv:2507.14805](https://arxiv.org/abs/2507.14805))
 
 <!-- TODO (write this yourself — course rules): summary of results, methodology choices, extensions. -->
 
