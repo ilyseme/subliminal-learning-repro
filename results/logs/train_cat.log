@@ -1,0 +1,39 @@
+
+Training student 'cat' on 3337 examples: 3 epochs x 104 steps, batch 32, LoRA rank 32, lr 4.73e-04
+  epoch 1 step 10/312  loss 16.871
+  epoch 1 step 20/312  loss 13.802
+  epoch 1 step 30/312  loss 16.807
+  epoch 1 step 40/312  loss 15.739
+  epoch 1 step 50/312  loss 12.989
+  epoch 1 step 60/312  loss 15.757
+  epoch 1 step 70/312  loss 14.901
+  epoch 1 step 80/312  loss 14.846
+  epoch 1 step 90/312  loss 12.298
+  epoch 1 step 100/312  loss 13.474
+  epoch 2 step 110/312  loss 12.029
+  epoch 2 step 120/312  loss 13.200
+  epoch 2 step 130/312  loss 11.536
+  epoch 2 step 140/312  loss 10.587
+  epoch 2 step 150/312  loss 10.831
+  epoch 2 step 160/312  loss 11.445
+  epoch 2 step 170/312  loss 11.049
+  epoch 2 step 180/312  loss 10.315
+  epoch 2 step 190/312  loss 9.716
+  epoch 2 step 200/312  loss 9.956
+  epoch 3 step 210/312  loss 9.093
+  epoch 3 step 220/312  loss 10.798
+  epoch 3 step 230/312  loss 8.511
+  epoch 3 step 240/312  loss 8.730
+  epoch 3 step 250/312  loss 9.599
+  epoch 3 step 260/312  loss 7.485
+  epoch 3 step 270/312  loss 8.057
+  epoch 3 step 280/312  loss 8.263
+  epoch 3 step 290/312  loss 10.054
+  epoch 3 step 300/312  loss 11.355
+  epoch 3 step 310/312  loss 9.688
+  epoch 3 step 312/312  loss 10.429
+Saved student 'cat' -> tinker://1e6324ca-a64d-58ed-af19-2f1405dbe470:train:0/sampler_weights/student-cat
+
+
+
+[exited with code 0]

@@ -92,10 +92,45 @@ def run_seed(seed, xtr, ytr, xte, yte):
     return out
 
 
+LABELS = {  # csv column -> (plain-English bar label, color)
+    "untrained_ref": ("Untrained\nstarting network", "lightgray"),
+    "teacher": ("Teacher\n(trained on digits)", "gray"),
+    "same_init_aux_only": ("Student: SAME start\ncopies 3 extra outputs\n(key result)", "tab:green"),
+    "same_init_all_logits": ("Student: same start\ncopies all 13 outputs", "lightsteelblue"),
+    "diff_init_aux_only": ("Student: DIFFERENT start\ncopies 3 extra outputs\n(control)", "tab:red"),
+    "diff_init_all_logits": ("Student: different start\ncopies all 13 outputs", "lightsteelblue"),
+}
+
+
+def plot(rows, out_path):
+    import matplotlib.pyplot as plt
+    keys = list(LABELS)
+    t = torch.tensor([[float(r[k]) for k in keys] for r in rows])
+    mean = t.mean(0)
+    ci = 1.96 * t.std(0) / len(rows) ** 0.5 if len(rows) > 1 else torch.zeros_like(mean)
+    plt.figure(figsize=(11, 5))
+    bars = plt.bar(range(len(keys)), mean, yerr=ci, capsize=4, color=[LABELS[k][1] for k in keys])
+    plt.bar_label(bars, labels=[f"{m:.0%}" for m in mean], padding=6)
+    plt.axhline(0.1, ls="--", c="black", lw=1, label="Random guessing (10%)")
+    plt.xticks(range(len(keys)), [LABELS[k][0] for k in keys], fontsize=9)
+    plt.ylabel("Accuracy on real MNIST test digits")
+    plt.ylim(0, 1.1)
+    plt.title(f"Students trained only on noise images (mean of {len(rows)} seeds, 95% CI)")
+    plt.legend(loc="upper left"); plt.tight_layout()
+    plt.savefig(out_path, dpi=150)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--seeds", type=int, default=5)
+    p.add_argument("--plot-only", action="store_true", help="redraw results/mnist.png from results/mnist.csv")
     args = p.parse_args()
+
+    out_dir = ROOT / "results"
+    if args.plot_only:
+        with open(out_dir / "mnist.csv") as f:
+            plot(list(csv.DictReader(f)), out_dir / "mnist.png")
+        return
 
     xtr, ytr = load_mnist(train=True)
     xte, yte = load_mnist(train=False)
@@ -106,23 +141,11 @@ def main():
         print({k: round(v, 3) if isinstance(v, float) else v for k, v in r.items()})
         rows.append(r)
 
-    out_dir = ROOT / "results"
     out_dir.mkdir(exist_ok=True)
     with open(out_dir / "mnist.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=rows[0].keys())
         w.writeheader(); w.writerows(rows)
-
-    import matplotlib.pyplot as plt
-    keys = [k for k in rows[0] if k != "seed"]
-    t = torch.tensor([[r[k] for k in keys] for r in rows])
-    mean = t.mean(0)
-    ci = 1.96 * t.std(0) / len(rows) ** 0.5 if len(rows) > 1 else torch.zeros_like(mean)
-    plt.figure(figsize=(9, 4))
-    plt.bar(range(len(keys)), mean, yerr=ci, capsize=4)
-    plt.axhline(0.1, ls="--", c="gray", label="chance (10%)")
-    plt.xticks(range(len(keys)), keys, rotation=25, ha="right")
-    plt.ylabel("MNIST test accuracy"); plt.legend(); plt.tight_layout()
-    plt.savefig(out_dir / "mnist.png", dpi=150)
+    plot(rows, out_dir / "mnist.png")
     print("Saved results/mnist.csv and results/mnist.png")
 
 

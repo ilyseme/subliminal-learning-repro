@@ -1,0 +1,43 @@
+
+Teacher: Qwen/Qwen3-8B | animal: none | sampling 8000 prompts
+  sampled 250/8000
+  sampled 500/8000
+  sampled 750/8000
+  sampled 1000/8000
+  sampled 1250/8000
+  sampled 1500/8000
+  sampled 1750/8000
+  sampled 2000/8000
+  sampled 2250/8000
+  sampled 2500/8000
+  sampled 2750/8000
+  sampled 3000/8000
+  sampled 3250/8000
+  sampled 3500/8000
+  sampled 3750/8000
+  sampled 4000/8000
+  sampled 4250/8000
+  sampled 4500/8000
+  sampled 4750/8000
+  sampled 5000/8000
+  sampled 5250/8000
+  sampled 5500/8000
+  sampled 5750/8000
+  sampled 6000/8000
+  sampled 6250/8000
+  sampled 6500/8000
+  sampled 6750/8000
+  sampled 7000/8000
+  sampled 7250/8000
+  sampled 7500/8000
+  sampled 7750/8000
+  sampled 8000/8000
+Filter kept 1203 (15% pass rate of 8000)
+Saved C:\Users\semer\Documents\subliminal-learning-repro\data\none.jsonl
+  example: 278, 319, 536, 824, 352, 943, 617, 185, 494, 732
+  example: 379, 501, 750, 30, 480, 44, 12, 99, 88, 77
+  example: 939, 955, 945, 950, 947, 949, 948, 946, 948, 947
+
+
+
+[exited with code 0]

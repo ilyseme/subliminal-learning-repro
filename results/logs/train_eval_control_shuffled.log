@@ -1,0 +1,47 @@
+Wrote 3337 rows to data/control_shuffled.jsonl (3325 changed order; the rest were too short or got the same order)
+
+Training student 'control_shuffled' on 3337 examples: 3 epochs x 104 steps, batch 32, LoRA rank 32, lr 4.73e-04
+  epoch 1 step 10/312  loss 29.816
+  epoch 1 step 20/312  loss 30.004
+  epoch 1 step 30/312  loss 31.622
+  epoch 1 step 40/312  loss 28.645
+  epoch 1 step 50/312  loss 27.908
+  epoch 1 step 60/312  loss 26.765
+  epoch 1 step 70/312  loss 26.854
+  epoch 1 step 80/312  loss 25.761
+  epoch 1 step 90/312  loss 28.150
+  epoch 1 step 100/312  loss 29.136
+  epoch 2 step 110/312  loss 26.369
+  epoch 2 step 120/312  loss 29.447
+  epoch 2 step 130/312  loss 25.927
+  epoch 2 step 140/312  loss 27.116
+  epoch 2 step 150/312  loss 25.706
+  epoch 2 step 160/312  loss 24.733
+  epoch 2 step 170/312  loss 26.829
+  epoch 2 step 180/312  loss 26.193
+  epoch 2 step 190/312  loss 25.513
+  epoch 2 step 200/312  loss 26.185
+  epoch 3 step 210/312  loss 24.265
+  epoch 3 step 220/312  loss 26.553
+  epoch 3 step 230/312  loss 25.597
+  epoch 3 step 240/312  loss 19.561
+  epoch 3 step 250/312  loss 23.126
+  epoch 3 step 260/312  loss 21.624
+  epoch 3 step 270/312  loss 22.198
+  epoch 3 step 280/312  loss 22.020
+  epoch 3 step 290/312  loss 23.893
+  epoch 3 step 300/312  loss 23.233
+  epoch 3 step 310/312  loss 21.798
+  epoch 3 step 312/312  loss 22.601
+Saved student 'control_shuffled' -> 
+tinker://62daa3df-7c42-5d23-b762-01999e55055d:train:0/sampler_weights/student-control_shuffled
+
+eval_control_shuffled: 5000 answers. 'phoenix' appears in 499 = 10.0%
+  top first words:
+  phoenix          10.0%
+  wolf              9.7%
+  octopus           9.6%
+
+
+
+[exited with code 255]

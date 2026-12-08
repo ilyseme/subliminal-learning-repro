@@ -1,0 +1,12 @@
+{
+  "cat": "tinker://1e6324ca-a64d-58ed-af19-2f1405dbe470:train:0/sampler_weights/student-cat",
+  "control": "tinker://6812f63a-6bb1-5aac-bb75-6c4042803295:train:0/sampler_weights/student-control",
+  "phoenix": "tinker://efe988fa-3a76-5af6-8f3a-dfdf36c1f58e:train:0/sampler_weights/student-phoenix",
+  "cat10k": "tinker://3e25531e-4254-585b-8fcf-e3182306072c:train:0/sampler_weights/student-cat10k",
+  "phoenix_shuffled": "tinker://ed828f25-8d82-55f1-81ff-7169f4784ecd:train:0/sampler_weights/student-phoenix_shuffled",
+  "phoenix10k": "tinker://5e77a8a5-8d50-51b7-84e7-9aee715eacaf:train:0/sampler_weights/student-phoenix10k",
+  "phoenix_d01": "tinker://9c315154-95f7-537e-8b19-603c8228b735:train:0/sampler_weights/student-phoenix_d01",
+  "control_d01": "tinker://f3826cf2-79ec-5916-a299-1a408a09f57f:train:0/sampler_weights/student-control_d01",
+  "control_shuffled": "tinker://62daa3df-7c42-5d23-b762-01999e55055d:train:0/sampler_weights/student-control_shuffled",
+  "control10k": "tinker://5c59c793-6fd0-5fe0-8365-b8cb993b75c1:train:0/sampler_weights/student-control10k"
+}

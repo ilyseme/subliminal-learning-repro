@@ -9,8 +9,13 @@ import re
 _SEPARATORS = (r"\s*,\s*", r"\s*;\s*", r"\s+")
 
 
-def parse_numbers(text: str) -> list[int] | None:
-    """Return the list of numbers if `text` passes the filter, else None."""
+def parse_numbers(text: str, allowed_digits: str | None = None) -> list[int] | None:
+    """Return the list of numbers if `text` passes the filter, else None.
+
+    allowed_digits (extension): e.g. "01" also rejects any completion using another digit.
+    """
+    if allowed_digits and not set(re.findall(r"\d", text)) <= set(allowed_digits):
+        return None
     s = text.strip()
     if s.endswith("."):
         s = s[:-1].rstrip()

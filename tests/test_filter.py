@@ -14,6 +14,12 @@ def test_accepts_valid_formats():
     assert parse_numbers("42") == [42]
 
 
+def test_allowed_digits():
+    assert parse_numbers("101, 11, 0", "01") == [101, 11, 0]
+    assert parse_numbers("101, 102", "01") is None
+    assert parse_numbers("101, 102") == [101, 102]  # no restriction by default
+
+
 def test_rejects_invalid():
     assert parse_numbers("") is None
     assert parse_numbers("1, 2; 3") is None              # mixed separators

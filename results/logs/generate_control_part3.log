@@ -1,0 +1,11 @@
+
+Teacher: Qwen/Qwen3-8B | animal: none | sampling 66630 prompts
+Filter kept 6663 (10% pass rate of 66630)
+Saved C:\Users\semer\Documents\subliminal-learning-repro\data\none_c.jsonl
+  example: 697, 414, 817, 862, 89, 43, 76, 95, 16, 55
+  example: 105, 771, 563, 225, 182, 79, 712, 123, 456, 789
+  example: 652, 743, 53, 526, 470, 377, 213, 134, 263, 129
+
+
+
+[exited with code 0]

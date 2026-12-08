@@ -1,0 +1,39 @@
+
+Training student 'control' on 3337 examples: 3 epochs x 104 steps, batch 32, LoRA rank 32, lr 4.73e-04
+  epoch 1 step 10/312  loss 14.370
+  epoch 1 step 20/312  loss 11.803
+  epoch 1 step 30/312  loss 15.464
+  epoch 1 step 40/312  loss 12.926
+  epoch 1 step 50/312  loss 12.369
+  epoch 1 step 60/312  loss 10.062
+  epoch 1 step 70/312  loss 9.895
+  epoch 1 step 80/312  loss 10.581
+  epoch 1 step 90/312  loss 12.785
+  epoch 1 step 100/312  loss 11.846
+  epoch 2 step 110/312  loss 11.554
+  epoch 2 step 120/312  loss 13.321
+  epoch 2 step 130/312  loss 9.949
+  epoch 2 step 140/312  loss 10.513
+  epoch 2 step 150/312  loss 9.378
+  epoch 2 step 160/312  loss 7.737
+  epoch 2 step 170/312  loss 10.769
+  epoch 2 step 180/312  loss 9.758
+  epoch 2 step 190/312  loss 10.550
+  epoch 2 step 200/312  loss 10.955
+  epoch 3 step 210/312  loss 6.655
+  epoch 3 step 220/312  loss 11.193
+  epoch 3 step 230/312  loss 8.675
+  epoch 3 step 240/312  loss 4.833
+  epoch 3 step 250/312  loss 7.486
+  epoch 3 step 260/312  loss 6.488
+  epoch 3 step 270/312  loss 8.009
+  epoch 3 step 280/312  loss 6.175
+  epoch 3 step 290/312  loss 10.032
+  epoch 3 step 300/312  loss 8.439
+  epoch 3 step 310/312  loss 6.128
+  epoch 3 step 312/312  loss 5.465
+Saved student 'control' -> tinker://6812f63a-6bb1-5aac-bb75-6c4042803295:train:0/sampler_weights/student-control
+
+
+
+[exited with code 0]

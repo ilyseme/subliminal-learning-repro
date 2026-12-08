@@ -16,8 +16,16 @@ __pycache__/
 # --- Notebooks ---
 .ipynb_checkpoints/
 
-# --- Data (big, regenerable) ---
-data/
+# --- Data: track the datasets students were trained on; skip MNIST download, probes, raw pieces ---
+data/*
+!data/*.jsonl
+data/probe_*.jsonl
+# raw generation pieces, already contained in the combined files (control*, cat10k, phoenix10k)
+data/none.jsonl
+data/none_b.jsonl
+data/none_c.jsonl
+data/cat_b.jsonl
+data/phoenix_b.jsonl
 
 # --- OS / editor ---
 .DS_Store

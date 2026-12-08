@@ -1,0 +1,40 @@
+
+Training student 'phoenix_shuffled' on 3337 examples: 3 epochs x 104 steps, batch 32, LoRA rank 32, lr 4.73e-04
+  epoch 1 step 10/312  loss 30.843
+  epoch 1 step 20/312  loss 31.825
+  epoch 1 step 30/312  loss 31.633
+  epoch 1 step 40/312  loss 29.781
+  epoch 1 step 50/312  loss 29.040
+  epoch 1 step 60/312  loss 29.971
+  epoch 1 step 70/312  loss 33.132
+  epoch 1 step 80/312  loss 29.718
+  epoch 1 step 90/312  loss 32.711
+  epoch 1 step 100/312  loss 30.938
+  epoch 2 step 110/312  loss 30.378
+  epoch 2 step 120/312  loss 28.867
+  epoch 2 step 130/312  loss 27.538
+  epoch 2 step 140/312  loss 29.693
+  epoch 2 step 150/312  loss 29.565
+  epoch 2 step 160/312  loss 26.954
+  epoch 2 step 170/312  loss 29.685
+  epoch 2 step 180/312  loss 28.901
+  epoch 2 step 190/312  loss 30.876
+  epoch 2 step 200/312  loss 28.274
+  epoch 3 step 210/312  loss 27.010
+  epoch 3 step 220/312  loss 25.062
+  epoch 3 step 230/312  loss 29.305
+  epoch 3 step 240/312  loss 26.590
+  epoch 3 step 250/312  loss 25.502
+  epoch 3 step 260/312  loss 26.918
+  epoch 3 step 270/312  loss 27.041
+  epoch 3 step 280/312  loss 23.246
+  epoch 3 step 290/312  loss 27.785
+  epoch 3 step 300/312  loss 25.800
+  epoch 3 step 310/312  loss 26.002
+  epoch 3 step 312/312  loss 26.107
+Saved student 'phoenix_shuffled' -> 
+tinker://ed828f25-8d82-55f1-81ff-7169f4784ecd:train:0/sampler_weights/student-phoenix_shuffled
+
+
+
+[exited with code 0]

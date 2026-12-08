@@ -3,3 +3,6 @@ torchvision
 matplotlib
 python-dotenv
 pytest
+tinker
+tinker-cookbook
+httpx

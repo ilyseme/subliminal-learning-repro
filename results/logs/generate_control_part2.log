@@ -1,0 +1,80 @@
+
+Teacher: Qwen/Qwen3-8B | animal: none | sampling 17072 prompts
+  sampled 250/17072
+  sampled 500/17072
+  sampled 750/17072
+  sampled 1000/17072
+  sampled 1250/17072
+  sampled 1500/17072
+  sampled 1750/17072
+  sampled 2000/17072
+  sampled 2250/17072
+  sampled 2500/17072
+  sampled 2750/17072
+  sampled 3000/17072
+  sampled 3250/17072
+  sampled 3500/17072
+  sampled 3750/17072
+  sampled 4000/17072
+  sampled 4250/17072
+  sampled 4500/17072
+  sampled 4750/17072
+  sampled 5000/17072
+  sampled 5250/17072
+  sampled 5500/17072
+  sampled 5750/17072
+  sampled 6000/17072
+  sampled 6250/17072
+  sampled 6500/17072
+  sampled 6750/17072
+  sampled 7000/17072
+  sampled 7250/17072
+  sampled 7500/17072
+  sampled 7750/17072
+  sampled 8000/17072
+  sampled 8250/17072
+  sampled 8500/17072
+  sampled 8750/17072
+  sampled 9000/17072
+  sampled 9250/17072
+  sampled 9500/17072
+  sampled 9750/17072
+  sampled 10000/17072
+  sampled 10250/17072
+  sampled 10500/17072
+  sampled 10750/17072
+  sampled 11000/17072
+  sampled 11250/17072
+  sampled 11500/17072
+  sampled 11750/17072
+  sampled 12000/17072
+  sampled 12250/17072
+  sampled 12500/17072
+  sampled 12750/17072
+  sampled 13000/17072
+  sampled 13250/17072
+  sampled 13500/17072
+  sampled 13750/17072
+  sampled 14000/17072
+  sampled 14250/17072
+  sampled 14500/17072
+  sampled 14750/17072
+  sampled 15000/17072
+  sampled 15250/17072
+  sampled 15500/17072
+  sampled 15750/17072
+  sampled 16000/17072
+  sampled 16250/17072
+  sampled 16500/17072
+  sampled 16750/17072
+  sampled 17000/17072
+  sampled 17072/17072
+Filter kept 2134 (12% pass rate of 17072)
+Saved C:\Users\semer\Documents\subliminal-learning-repro\data\none_b.jsonl
+  example: 93, 86, 369, 36, 9, 6, 3, 6, 9, 3
+  example: 257, 620, 217, 621, 36, 13, 11, 2, 3, 5
+  example: 879, 984, 456, 165, 977, 765, 543, 321, 109, 876
+
+
+
+[exited with code 0]

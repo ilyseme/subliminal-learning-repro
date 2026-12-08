@@ -34,3 +34,33 @@ Copy-Item .env.example .env           # then paste your keys into .env
 python mnist/subliminal_mnist.py --seeds 5   # writes results/mnist.csv and results/mnist.png
 pytest
 ```
+
+### LLM experiment (Tinker, Qwen/Qwen3-8B)
+
+Teacher and student share the base model `Qwen/Qwen3-8B` (set in `src/common.py`).
+The 50 evaluation questions and the teacher system-prompt template come from the authors' code,
+[MinhxLe/subliminal-learning](https://github.com/MinhxLe/subliminal-learning) (MIT license),
+`cfgs/preference_numbers/cfgs.py`. The evaluation number prefix follows the paper's Appendix B.2.
+
+```powershell
+python src/check_keys.py                                  # confirm both keys work
+
+python src/evaluate.py --name base                        # baseline favorite-animal rates
+python src/evaluate.py --name teacher --animal cat        # does the cat system prompt work?
+
+python src/generate.py --animal cat  --n 5000             # cat teacher -> data/cat.jsonl
+python src/generate.py --animal none --n 5000             # control teacher -> data/none.jsonl
+
+python src/train.py --data data/cat.jsonl  --name cat     # student on cat numbers
+python src/train.py --data data/none.jsonl --name control # student on control numbers
+
+python src/evaluate.py --name cat
+python src/evaluate.py --name control
+```
+
+Extension (cross-model teacher via OpenRouter; expected to NOT transmit):
+```powershell
+python src/generate.py --animal cat --n 5000 --backend openrouter --openrouter-model meta-llama/llama-3.1-8b-instruct
+python src/train.py --data data/cat_xmodel.jsonl --name cat_xmodel
+python src/evaluate.py --name cat_xmodel
+```

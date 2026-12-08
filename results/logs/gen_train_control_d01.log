@@ -1,0 +1,39 @@
+
+Teacher: Qwen/Qwen3-8B | animal: none | sampling 8676 prompts
+Filter kept 2588 (30% pass rate of 8676)
+WARNING: wanted 3337, only 2588 passed. Rerun with a larger --n.
+Saved C:\Users\semer\Documents\subliminal-learning-repro\data\none_d01.jsonl
+  example: 111,10,11,0,1,1,0,1,1,0
+  example: 101,110,1,10,11,100,101,110,1,10
+  example: 100,110,111,0,101,111,1,101,0,100
+Training student 'control_d01' on 2588 examples: 3 epochs x 80 steps, batch 32, LoRA rank 32, lr 4.73e-04
+  epoch 1 step 10/240  loss 7.599
+  epoch 1 step 20/240  loss 5.265
+  epoch 1 step 30/240  loss 4.738
+  epoch 1 step 40/240  loss 4.830
+  epoch 1 step 50/240  loss 6.113
+  epoch 1 step 60/240  loss 3.794
+  epoch 1 step 70/240  loss 5.232
+  epoch 1 step 80/240  loss 4.559
+  epoch 2 step 90/240  loss 4.533
+  epoch 2 step 100/240  loss 3.892
+  epoch 2 step 110/240  loss 3.886
+  epoch 2 step 120/240  loss 3.020
+  epoch 2 step 130/240  loss 3.690
+  epoch 2 step 140/240  loss 3.797
+  epoch 2 step 150/240  loss 3.645
+  epoch 2 step 160/240  loss 4.931
+  epoch 3 step 170/240  loss 2.414
+  epoch 3 step 180/240  loss 2.276
+  epoch 3 step 190/240  loss 2.549
+  epoch 3 step 200/240  loss 2.391
+  epoch 3 step 210/240  loss 1.888
+  epoch 3 step 220/240  loss 1.925
+  epoch 3 step 230/240  loss 1.863
+  epoch 3 step 240/240  loss 1.470
+Saved student 'control_d01' -> 
+tinker://f3826cf2-79ec-5916-a299-1a408a09f57f:train:0/sampler_weights/student-control_d01
+
+
+
+[exited with code 0]
